@@ -5,7 +5,7 @@ The project is structured in the following way:
 
         app/
         ├─ src/main/
-        │   ├─ java/com/example/baseapp/
+        │   ├─ kotlin/com/game-card-mrdle/
         │   │   ├─ data/
         │   │   │   ├─ db/
         │   │   │   │   ├─ AppDatabase.kt
@@ -40,3 +40,20 @@ The `FlywayLikeMigrator` class is responsible for executing these migration scri
 ensuring that the schema is up-to-date and that any necessary data seeding is performed. 
 The `schema_history.sql` file is used to track the applied migrations and their versions, 
 allowing for easy rollback and management of database changes over time.  
+
+## Icons Instructions
+Crea un PNG de 48×48 o 96×96
+
+    res/mipmap-mdpi/ic_launcher.png
+    res/mipmap-hdpi/ic_launcher.png
+    res/mipmap-xhdpi/ic_launcher.png
+    res/mipmap-xxhdpi/ic_launcher.png
+    res/mipmap-xxxhdpi/ic_launcher.png
+
+O más fácil:
+
+👉 Android Studio tiene un generador de iconos  
+    
+    File → New → Image Asset
+
+Esto te creará automáticamente todas las carpetas mipmap-*.
